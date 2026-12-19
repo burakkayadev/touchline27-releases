@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: TOUCHLINE 27 · touchline27.com
+    url: https://touchline27.com/
+    about: Resmi site; oyun hakkında bilgi ve iletişim. / Official website; game information and contact.
+  - name: TOUCHLINE 27 · İndirme sayfası / Download page
+    url: https://github.com/burakkayadev/touchline27-releases/releases/latest
+    about: Son sürümü indirin; hatayı bildirmeden önce son sürümde deneyin. / Get the latest release and check the bug on it before reporting.

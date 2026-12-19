@@ -1,0 +1,68 @@
+name: Hata bildirimi / Bug report
+description: TOUCHLINE 27'deki bir hatayı adım adım bildirin. / Report a bug in TOUCHLINE 27 step by step.
+title: "[Hata / Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **TR** · Önce açık sorunlara bakın; aynı hata varsa oraya yazın. Güvenlik açıklarını burada paylaşmayın, [güvenlik politikasındaki](https://github.com/burakkayadev/touchline27-releases/security/policy) özel bildirim yolunu kullanın. E-posta, telefon ya da parola gibi kişisel bilgi yazmayın.
+
+        **EN** · Check open issues first; if the bug is already reported, add to it. Do not post security vulnerabilities here; use the private reporting path in the [security policy](https://github.com/burakkayadev/touchline27-releases/security/policy). Do not include personal data such as e-mail addresses, phone numbers or passwords.
+  - type: dropdown
+    id: urun
+    attributes:
+      label: Ürün / Product
+      options:
+        - TOUCHLINE 27
+        - Site (touchline27.com)
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Sürüm / Version
+      description: Oyunun ya da indirdiğiniz dosyanın sürümü. Site için tarih yeterli. / Version of the game or of the downloaded file. For the site, the date is enough.
+      placeholder: v2026.1215.6
+    validations:
+      required: true
+  - type: input
+    id: isletim-sistemi
+    attributes:
+      label: İşletim sistemi / Operating system
+      description: Site için tarayıcıyı da yazın. / For the site, add the browser too.
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Adımlar / Steps to reproduce
+      description: Hatayı yeniden oluşturan adımlar. / Steps that reproduce the bug.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen
+    attributes:
+      label: Beklenen / Expected
+      description: Ne olmasını bekliyordunuz? / What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: olan
+    attributes:
+      label: Olan / Actual
+      description: Bunun yerine ne oldu? Hata mesajı varsa aynen yazın. / What happened instead? Copy any error message exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: ek
+    attributes:
+      label: Ek bilgi / Additional information
+      description: Ekran görüntüsü ya da günlük dosyası ekleyebilirsiniz. / You can attach screenshots or log files.
+    validations:
+      required: false
