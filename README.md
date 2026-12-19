@@ -1,31 +1,127 @@
-# TOUCHLINE 27 — indirmeler / downloads
+# TOUCHLINE 27
 
-TOUCHLINE 27, 2026/27 sezonu için bir futbol menajerlik oyunudur: **33 lig, 14 ülke, 576 kulüp, 15.402 gerçek futbolcu, 632 güncel forma, 69 milli takım** ve canlı 3D maç motoru.
-Bu depo yalnızca hazır paketleri barındırır; kaynak kodu içermez.
+2026/27 sezonu için ücretsiz futbol menajerlik oyunu: 41 lig, 21 ülke, 736 kulüp ve canlı 3D maç motoru.<br>
+A free football management game for the 2026/27 season: 41 leagues, 21 countries, 736 clubs and a live 3D match engine.
 
-**Tarayıcıda oyna (kurulum yok):** https://touchline27.com/oyna/
-**Tanıtım sitesi:** https://touchline27.com/
+<p>
+  <img src="media/match.jpg" width="49%" alt="3D maç motoru, gece maçı / 3D match engine, night match">
+  <img src="media/squad.jpg" width="49%" alt="Kadro ekranı, 4-2-3-1 diziliş / Squad screen, 4-2-3-1 formation">
+</p>
 
-## İndir
+[Türkçe](#türkçe) · [English](#english)
 
-En güncel sürüm: [Releases](../../releases/latest)
+## Türkçe
 
-| Platform | Dosya | Nasıl açılır |
+Bu depo yalnızca hazır paketleri barındırır; kaynak kodu içermez. Kurulum istemeyen tarayıcı sürümü: **[touchline27.com/oyna](https://touchline27.com/oyna/)** · Tanıtım sitesi: **[touchline27.com](https://touchline27.com/)**
+
+### İndir
+
+En güncel sürüm ve sürüm notları (TR + EN): **[son sürüm sayfası](https://github.com/burakkayadev/touchline27-releases/releases/latest)**
+
+| Platform | Dosya | Not |
 |---|---|---|
-| Windows 10/11 (64 bit) | TOUCHLINE27-Setup.exe | Kurulum dosyasını çalıştır; masaüstü ve Başlat menüsü kısayolunu kurar. Kayıtlar %APPDATA% içinde korunur. Çevrimdışı çalışır. |
-| Linux x64 | TOUCHLINE27-linux-x64.tar.gz | Arşivi aç, klasördeki 	ouchline27 dosyasını çalıştır (ayrıntılar OKUBENI.txt içinde). |
-| Android | TOUCHLINE27-match-demo-android.apk | Yalnızca 3D maç demosu (tam oyun değil). Tam oyun için tarayıcı sürümünü kullan. |
+| Windows 10/11, 64 bit | [`TOUCHLINE27-Setup.exe`](https://github.com/burakkayadev/touchline27-releases/releases/latest/download/TOUCHLINE27-Setup.exe) | Kurulum dosyası |
+| Linux x64 | [`TOUCHLINE27-linux-x64.tar.gz`](https://github.com/burakkayadev/touchline27-releases/releases/latest/download/TOUCHLINE27-linux-x64.tar.gz) | Arşiv, kurulum gerekmez |
+| Android | [`TOUCHLINE27-match-demo-android.apk`](https://github.com/burakkayadev/touchline27-releases/releases/latest/download/TOUCHLINE27-match-demo-android.apk) | Yalnız 3D maç demosu |
 
-Uygulama kod imzalı değildir; Windows ilk açılışta SmartScreen uyarısı gösterebilir ("Ek bilgi" → "Yine de çalıştır").
-Kendi müziğini dinlemek için uygulama klasörüne music/ adlı bir klasör açıp .mp3 dosyalarını koyabilirsin; klasör boşsa yerleşik müzik çalar.
+Android'de tam oyun tarayıcıda oynanır: [touchline27.com/oyna](https://touchline27.com/oyna/) adresini Chrome'da aç; istersen menüden *Uygulamayı yükle* ile ana ekrana ekle. Sürüm sayfasındaki `TOUCHLINE27-Setup.exe.blockmap` ve `latest.yml` oyunun güncelleyicisi içindir; bunları indirmen gerekmez.
+
+### Kurulum
+
+**Windows.** `TOUCHLINE27-Setup.exe` dosyasını çalıştır. Kurulum klasörünü seçebilirsin; masaüstüne ve Başlat menüsüne *TOUCHLINE 27* kısayolu eklenir. Uygulama kod imzalı değildir; Windows SmartScreen uyarı verirse **Ek bilgi › Yine de çalıştır**. Kariyer kayıtları Windows kullanıcı klasöründe (`%APPDATA%`) tutulur; güncelleme ve kaldırma onları silmez.
+
+**Linux.** Arşivi aç ve oyunu başlat:
+
+```sh
+tar -xzf TOUCHLINE27-linux-x64.tar.gz
+cd TOUCHLINE27-linux-x64
+./bm27
+```
+
+Kariyer kayıtları ve ayarlar bu klasördeki `userdata/` klasöründe tutulur.
+
+### Güncelleme
+
+**Windows.** Oyun açıldıktan kısa süre sonra yeni sürümü kendisi denetler ve varsa ana menüde haber verir. **Ayarlar › Güncellemeler** bölümünde önce **İndir**, sonra **Yeniden başlat ve kur** düğmesine bas. İndirilen dosya kurulmadan önce doğrulanır; kariyerin kaydedilir ve oyun yeniden açılır.
+
+**Linux.** Yeni sürüm çıktığında oyun haber verir ve indirme sayfasını açar. Yeni arşivi ayrı bir klasöre aç, eski klasördeki `userdata/` klasörünü yenisine kopyala; sonra eski klasörü silebilirsin.
+
+### Dosyayı doğrula (SHA-256)
+
+Sürüm sayfasında her dosyanın yanında `sha256:` ile başlayan bir değer ve kopyalama düğmesi bulunur. İndirdiğin dosyanın değerini hesaplayıp bununla karşılaştır; aynı değilse dosyayı açma, yeniden indir. Komutu dosyanın bulunduğu klasörde çalıştır.
+
+Windows (PowerShell):
+
+```powershell
+Get-FileHash .\TOUCHLINE27-Setup.exe -Algorithm SHA256
+```
+
+Linux:
+
+```sh
+sha256sum TOUCHLINE27-linux-x64.tar.gz
+```
+
+Çıkan değer, `sha256:` sonrasındaki değerle aynı olmalı; büyük-küçük harf fark etmez. Diğer dosyalar için yalnız dosya adını değiştir.
+
+### Notlar
+
+TOUCHLINE 27 kişisel, ticari olmayan bir hayran projesidir; resmî lisanslı bir ürün değildir ve hiçbir kulüp, lig, federasyon ya da yayıncıyla bağlantısı yoktur. Oyuncu güç değerleri resmî değildir. Kulüp, lig ve yayıncı adları, armaları ve logoları sahiplerinin markalarıdır. 3D oyuncu modelleri: Microsoft Rocketbox Avatar Library (MIT). Forma çizimleri: Wikipedia ve Wikimedia Commons katkıcıları (CC BY-SA). Tüm krediler ve lisanslar: [touchline27.com/krediler](https://touchline27.com/krediler/)
 
 ## English
 
-TOUCHLINE 27 is a football management game for the 2026/27 season: **33 leagues, 14 countries, 576 clubs, 15,402 real players, 632 current kits, 69 national teams** and a live 3D match engine. This repository only hosts ready-made packages, not source code.
-Play in your browser with nothing to install: https://touchline27.com/oyna/ — or download the Windows installer (TOUCHLINE27-Setup.exe) or Linux archive from [Releases](../../releases/latest). The Android APK is a 3D match demo only.
+This repository only hosts ready-made packages; it contains no source code. Browser version, nothing to install: **[touchline27.com/oyna](https://touchline27.com/oyna/)** · Website: **[touchline27.com](https://touchline27.com/)**
 
-## Notlar / Notes
+### Download
 
-Kişisel, ticari olmayan bir hayran projesidir. Oyuncu güç değerleri resmi değildir.
-Oyuncu modelleri: Microsoft Rocketbox (MIT). Forma çizimleri: Wikipedia ve Wikimedia Commons katkıcıları (CC BY-SA). Kulüp, lig ve yayıncı logoları ile oyuncu fotoğraflarının hakları sahiplerine aittir.
-A personal, non-commercial fan project. Player ratings are not official. Club, league and broadcaster logos and player photos belong to their owners.
+Latest version and release notes (TR + EN): **[latest release page](https://github.com/burakkayadev/touchline27-releases/releases/latest)**
+
+| Platform | File | Note |
+|---|---|---|
+| Windows 10/11, 64-bit | [`TOUCHLINE27-Setup.exe`](https://github.com/burakkayadev/touchline27-releases/releases/latest/download/TOUCHLINE27-Setup.exe) | Installer |
+| Linux x64 | [`TOUCHLINE27-linux-x64.tar.gz`](https://github.com/burakkayadev/touchline27-releases/releases/latest/download/TOUCHLINE27-linux-x64.tar.gz) | Archive, no installation needed |
+| Android | [`TOUCHLINE27-match-demo-android.apk`](https://github.com/burakkayadev/touchline27-releases/releases/latest/download/TOUCHLINE27-match-demo-android.apk) | 3D match demo only |
+
+On Android, the full game runs in the browser: open [touchline27.com/oyna](https://touchline27.com/oyna/) in Chrome and, if you like, add it to your home screen with *Install app* in the menu. `TOUCHLINE27-Setup.exe.blockmap` and `latest.yml` on the release page are for the game's updater; you don't need to download them.
+
+### Install
+
+**Windows.** Run `TOUCHLINE27-Setup.exe`. You can choose the install folder; a *TOUCHLINE 27* shortcut is added to the desktop and the Start menu. The app is not code-signed, so if Windows SmartScreen shows a warning, choose **More info › Run anyway**. Career saves are kept in your Windows user folder (`%APPDATA%`); updating or uninstalling does not delete them.
+
+**Linux.** Extract the archive and start the game:
+
+```sh
+tar -xzf TOUCHLINE27-linux-x64.tar.gz
+cd TOUCHLINE27-linux-x64
+./bm27
+```
+
+Career saves and settings are kept in the `userdata/` folder inside this folder.
+
+### Updates
+
+**Windows.** Shortly after launch, the game checks for a new version by itself and, if there is one, tells you on the main menu. In **Settings › Updates**, choose **Download**, then **Restart and install**. The download is verified before it is installed; your career is saved and the game reopens.
+
+**Linux.** When a new version is out, the game tells you and opens the download page. Extract the new archive into a separate folder and copy the `userdata/` folder from the old folder into the new one; then you can delete the old folder.
+
+### Verify your download (SHA-256)
+
+On the release page, every file has a value starting with `sha256:` and a copy button next to it. Compute the value of the file you downloaded and compare the two; if they differ, don't open the file and download it again. Run the command in the folder that contains the file.
+
+Windows (PowerShell):
+
+```powershell
+Get-FileHash .\TOUCHLINE27-Setup.exe -Algorithm SHA256
+```
+
+Linux:
+
+```sh
+sha256sum TOUCHLINE27-linux-x64.tar.gz
+```
+
+The output must match the value after `sha256:`; upper or lower case does not matter. For the other files, only change the file name.
+
+### Notes
+
+TOUCHLINE 27 is a personal, non-commercial fan project. It is not an officially licensed product and is not affiliated with any club, league, federation or broadcaster. Player ratings are not official. Club, league and broadcaster names, crests and logos are trademarks of their owners. 3D player models: Microsoft Rocketbox Avatar Library (MIT). Kit drawings: Wikipedia and Wikimedia Commons contributors (CC BY-SA). Full credits and licences (in Turkish): [touchline27.com/krediler](https://touchline27.com/krediler/)
