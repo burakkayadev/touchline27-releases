@@ -3,9 +3,9 @@
 2026/27 sezonu için ücretsiz futbol menajerlik oyunu: 41 lig, 21 ülke, 736 kulüp ve canlı 3D maç motoru.<br>
 A free football management game for the 2026/27 season: 41 leagues, 21 countries, 736 clubs and a live 3D match engine.
 
-<p>
-  <img src="media/match.jpg" width="49%" alt="3D maç motoru, gece maçı / 3D match engine, night match">
-  <img src="media/squad.jpg" width="49%" alt="Kadro ekranı, 4-2-3-1 diziliş / Squad screen, 4-2-3-1 formation">
+<p align="center">
+  <img src="media/match.jpg" width="400" alt="3D maç motoru, gece maçı / 3D match engine, night match">
+  <img src="media/squad.jpg" width="400" alt="Kadro ekranı, 4-2-3-1 diziliş / Squad screen, 4-2-3-1 formation">
 </p>
 
 [Türkçe](#türkçe) · [English](#english)
@@ -44,7 +44,7 @@ Kariyer kayıtları ve ayarlar bu klasördeki `userdata/` klasöründe tutulur.
 
 **Windows.** Oyun açıldıktan kısa süre sonra yeni sürümü kendisi denetler ve varsa ana menüde haber verir. **Ayarlar › Güncellemeler** bölümünde önce **İndir**, sonra **Yeniden başlat ve kur** düğmesine bas. İndirilen dosya kurulmadan önce doğrulanır; kariyerin kaydedilir ve oyun yeniden açılır.
 
-**Linux.** Yeni sürüm çıktığında oyun haber verir ve indirme sayfasını açar. Yeni arşivi ayrı bir klasöre aç, eski klasördeki `userdata/` klasörünü yenisine kopyala; sonra eski klasörü silebilirsin.
+**Linux.** Oyun açıldıktan kısa süre sonra yeni sürümü denetler ve varsa ana menüde haber verir. Sürüm sayfası kendiliğinden açılmaz: **Ayarlar › Güncellemeler** bölümündeki **İndirme sayfasını aç** düğmesine basınca tarayıcıda açılır. Yeni arşivi ayrı bir klasöre aç, eski klasördeki `userdata/` klasörünü yenisine kopyala; sonra eski klasörü silebilirsin.
 
 ### Dosyayı doğrula (SHA-256)
 
@@ -102,7 +102,7 @@ Career saves and settings are kept in the `userdata/` folder inside this folder.
 
 **Windows.** Shortly after launch, the game checks for a new version by itself and, if there is one, tells you on the main menu. In **Settings › Updates**, choose **Download**, then **Restart and install**. The download is verified before it is installed; your career is saved and the game reopens.
 
-**Linux.** When a new version is out, the game tells you and opens the download page. Extract the new archive into a separate folder and copy the `userdata/` folder from the old folder into the new one; then you can delete the old folder.
+**Linux.** Shortly after launch, the game checks for a new version and, if there is one, tells you on the main menu. The release page does not open by itself: in **Settings › Updates**, choose **Open download page** to open it in your browser. Extract the new archive into a separate folder and copy the `userdata/` folder from the old folder into the new one; then you can delete the old folder.
 
 ### Verify your download (SHA-256)
 
