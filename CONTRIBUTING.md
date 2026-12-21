@@ -4,6 +4,8 @@
 
 ### Hata bildirme
 
+> Proje artık geliştirilmiyor; bildirilen hatalar düzeltilmeyecek.
+
 - Bu deponun **Issues** sekmesinde **Hata bildirimi / Bug report** formunu doldurun. Bu depo TOUCHLINE 27 ve touchline27.com hatalarını toplar.
 - Önce açık sorunlara bakın. Aynı hata bildirildiyse yeni sorun açmak yerine oraya ek bilgi yazın.
 - Her bildirimde tek bir hata anlatın; sürümü ve adımları ekleyin.
@@ -22,6 +24,8 @@ TOUCHLINE 27'nin kaynak kodu herkese açık değildir; bu yüzden oyuna kod katk
 ## English
 
 ### Reporting bugs
+
+> The project is no longer developed; reported bugs will not be fixed.
 
 - Fill in the **Hata bildirimi / Bug report** form in the **Issues** tab of this repository. This repository collects bugs in TOUCHLINE 27 and touchline27.com.
 - Check open issues first. If the bug is already reported, add your details there instead of opening a new issue.

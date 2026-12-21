@@ -4,6 +4,8 @@
 
 ### Desteklenen sürümler
 
+> Proje artık geliştirilmiyor; yeni güvenlik düzeltmesi beklemeyin.
+
 Güvenlik düzeltmeleri yalnız TOUCHLINE 27'nin en son yayımlanan sürümüne gelir. Önceki sürümler güncellenmez.
 
 | Sürüm | Güvenlik düzeltmesi |
@@ -26,6 +28,8 @@ Zafiyetleri herkese açık sorun (issue), tartışma ya da çekme isteğinde (pu
 ## English
 
 ### Supported versions
+
+> The project is no longer developed; do not expect new security fixes.
 
 Security fixes are released only for the latest published version of TOUCHLINE 27. Earlier versions are not updated.
 

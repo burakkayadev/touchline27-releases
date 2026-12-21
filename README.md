@@ -1,4 +1,18 @@
+<p align="center"><img src="media/son-duduk.png" width="100%" alt="TOUCHLINE 27: Son düdük. Geliştirme tamamlandı."></p>
+
 # TOUCHLINE 27
+
+> ### TOUCHLINE 27 · Son düdük
+>
+> TOUCHLINE 27, hep yapmak istediğim oyundu. Küçük bir hevesle başladı; 41 lige, 736 kulübe ve canlı bir 3D maç motoruna kadar büyüdü. Tek başıma yetişebileceğimden de büyük oldu.
+>
+> Bu yüzden burada duruyorum. **Oyun artık güncellenmeyecek ve geliştirilmeyecek.** Belki bir gün geri dönerim; şimdilik söz vermiyorum.
+>
+> Sitesi ve indirmeleri yerinde duruyor. Yeni sürüm ve hata düzeltmesi gelmeyecek.
+>
+> Oynayan, deneyen herkese teşekkürler. ⚽
+>
+> **Burak**
 
 2026/27 sezonu için ücretsiz futbol menajerlik oyunu: 41 lig, 21 ülke, 736 kulüp ve canlı 3D maç motoru.<br>
 A free football management game for the 2026/27 season: 41 leagues, 21 countries, 736 clubs and a live 3D match engine.
@@ -69,6 +83,18 @@ sha256sum TOUCHLINE27-linux-x64.tar.gz
 TOUCHLINE 27 kişisel, ticari olmayan bir hayran projesidir; resmî lisanslı bir ürün değildir ve hiçbir kulüp, lig, federasyon ya da yayıncıyla bağlantısı yoktur. Oyuncu güç değerleri resmî değildir. Kulüp, lig ve yayıncı adları, armaları ve logoları sahiplerinin markalarıdır. 3D oyuncu modelleri: Microsoft Rocketbox Avatar Library (MIT). Forma çizimleri: Wikipedia ve Wikimedia Commons katkıcıları (CC BY-SA). Tüm krediler ve lisanslar: [touchline27.com/krediler](https://touchline27.com/krediler/)
 
 ## English
+
+> ### TOUCHLINE 27 · Final whistle
+>
+> TOUCHLINE 27 was the game I always wanted to make. It started as a small spark and grew into 41 leagues, 736 clubs and a live 3D match engine. It became bigger than I can keep up with on my own.
+>
+> So I'm stopping here. **The game will no longer be updated or developed.** I may come back to it one day; for now I'm not promising anything.
+>
+> The website and downloads stay where they are. There will be no new releases or bug fixes.
+>
+> Thank you to everyone who played and tried it. ⚽
+>
+> **Burak**
 
 This repository only hosts ready-made packages; it contains no source code. Browser version, nothing to install: **[touchline27.com/oyna](https://touchline27.com/oyna/)** · Website: **[touchline27.com](https://touchline27.com/)**
 
